@@ -168,7 +168,7 @@ const adaptive = `<style>
 
 /* ═════════════ 1. Hero ═════════════ */
 {
-  const H = 544;
+  const H = 480;
   // card (right) — mirrors the reference's sign-in card
   const cx = 688, cw = 448, ch = 352, cy = (H - ch) / 2;
   const bx = cx + 32, by = cy + 136, bw = cw - 64, bh = 176;
@@ -192,20 +192,14 @@ const adaptive = `<style>
   const marks = ["#444440", "#777772", "#b4b4ae", C.text]
     .map((c, i) => `<rect x="${cx + 32 + i * 6}" y="${cy + 32}" width="4" height="4" fill="${c}"/>`)
     .join("");
-  const [logoSvg, logoEnd] = logo(64, 64, 4);
 
   const body = `
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.bg}" stroke="${C.line}"/>
-${logoSvg}
-${pix("Jayvan", logoEnd, 72, 3, C.text)}
+${pix("Hi, I'm", 64, 121, 10, C.text)}
+${pix("Jayvan", 64, 207, 10, C.text)}
 
-${pix("Hi, I'm", 64, 136, 10, C.text)}
-${pix("Jayvan", 64, 222, 10, C.text)}
-
-<text x="64" y="340" fill="${C.muted}" font-size="19">I build clean, responsive, and user-friendly digital</text>
-<text x="64" y="368" fill="${C.muted}" font-size="19">experiences with modern web and mobile technologies.</text>
-
-${equalizer(64, 416, 42, 7, 8, 10)}
+<text x="64" y="325" fill="${C.muted}" font-size="19">I build clean, responsive, and user-friendly digital</text>
+<text x="64" y="353" fill="${C.muted}" font-size="19">experiences with modern web and mobile technologies.</text>
 
 <!-- profile card -->
 <rect x="${cx + .5}" y="${cy + .5}" width="${cw - 1}" height="${ch - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
