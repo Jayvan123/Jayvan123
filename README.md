@@ -1,74 +1,24 @@
 <div align="center">
 
-# Hi, I'm Jayvan 👋
-
-<h3>Software Developer</h3>
-
-<br>
-
-I build clean, responsive, and user-friendly digital experiences using modern web and mobile technologies.
+<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building clean, responsive, user-friendly web and mobile experiences" />
 
 <br><br>
 
-<!--
-  Previously: a full-width 3D GitHub contribution graph
-  (./profile-3d-contrib/profile-night-rainbow.svg) — the isometric grid +
-  radar chart + language donut shown in the screenshot. Replaced below
-  with a small looping "developer coding" GIF for a simpler, lighter-weight
-  header visual. To bring the contribution graph back, restore:
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Jayvan's 3D GitHub Contribution Graph" />
--->
+<img src="./assets/h-focus.svg" width="100%" alt="What I do" />
+<img src="./assets/focus.svg" width="100%" alt="Interfaces, systems, and mobile apps" />
 
-</div>
+<br><br>
 
----
+<img src="./assets/h-stack.svg" width="100%" alt="Tech stack" />
+<img src="./assets/stack.svg" width="100%" alt="TypeScript, JavaScript, C++, Java, PHP, Python · React, Next.js, Vite, Tailwind CSS, Electron, Bootstrap, HTML5, CSS3 · Node.js, Express.js, Laravel · React Native, Expo, Flutter · MySQL, PostgreSQL · Postman, Figma, Git" />
 
-<!--
-## 👨‍💻 About Me
+<br><br>
 
-- 💻 I enjoy building **modern, responsive interfaces** and reusable components.
-- 🎨 I care about **clean UI, thoughtful UX, and polished interactions**.
-- 🚀 I work with both **frontend and backend technologies** to turn ideas into functional products.
-- 📱 I build and explore **cross-platform mobile applications**.
-- 🛠️ I use modern development tools and workflows to create maintainable projects.
-- 🌱 I'm continuously learning and improving my development skills.
--->
+<img src="./assets/h-activity.svg" width="100%" alt="GitHub activity" />
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Jayvan's 3D GitHub contribution graph" />
 
----
+<br><br>
 
-<div align="center">
-
-# 💻 Tech Stack
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Programming Languages</strong><br><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=typescript,javascript,cpp,java,php,python&theme=dark&perline=3" alt="TypeScript, JavaScript, C++, Java, PHP, and Python" />
-    </td>
-    <td width="34%" valign="top">
-      <strong>Frontend Development</strong><br><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,vite,tailwindcss,electron,bootstrap,html,css&theme=dark&perline=4" alt="React, Next.js, Vite, Tailwind CSS, Electron, Bootstrap, HTML5, and CSS3" />
-    </td>
-    <td width="33%" valign="top">
-      <strong>Backend Development</strong><br><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,laravel&theme=dark" alt="Node.js, Express.js, and Laravel" />
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Mobile Development</strong><br><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=reactnative,expo,flutter&theme=dark" alt="React Native, Expo, and Flutter" />
-    </td>
-    <td width="34%" valign="top">
-      <strong>Databases</strong><br><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,postgresql&theme=dark" alt="MySQL and PostgreSQL" />
-    </td>
-    <td width="33%" valign="top">
-      <strong>Tools &amp; Platforms</strong><br><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=postman,figma,git&theme=dark" alt="Postman, Figma, and Git" />
-    </td>
-  </tr>
-</table>
+<img src="./assets/footer.svg" width="100%" alt="Always building, always learning." />
 
 </div>
