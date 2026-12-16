@@ -4,10 +4,11 @@
 
 <br><br>
 
+<!--
+  What I do (hidden). To show it again, remove this comment wrapper.
 <img src="./assets/h-focus.svg" width="100%" alt="What I do" />
 <img src="./assets/focus.svg" width="100%" alt="Interfaces, systems, and mobile apps" />
-
-<br><br>
+-->
 
 <img src="./assets/h-stack.svg" width="100%" alt="Tech stack" />
 <img src="./assets/stack.svg" width="100%" alt="TypeScript, JavaScript, C++, Java, PHP, Python · React, Next.js, Vite, Tailwind CSS, Electron, Bootstrap, HTML5, CSS3 · Node.js, Express.js, Laravel · React Native, Expo, Flutter · MySQL, PostgreSQL · Postman, Figma, Git" />
