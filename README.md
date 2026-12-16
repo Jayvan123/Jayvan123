@@ -13,8 +13,6 @@
 <img src="./assets/h-stack.svg" width="100%" alt="Tech stack" />
 <img src="./assets/stack.svg" width="100%" alt="TypeScript, JavaScript, C++, Java, PHP, Python · React, Next.js, Vite, Tailwind CSS, Electron, Bootstrap, HTML5, CSS3 · Node.js, Express.js, Laravel · React Native, Expo, Flutter · MySQL, PostgreSQL · Postman, Figma, Git" />
 
-<br><br>
-
 <!--
   GitHub activity (hidden). To show it again, remove this comment wrapper.
 <img src="./assets/h-activity.svg" width="100%" alt="GitHub activity" />
