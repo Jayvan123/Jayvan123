@@ -5,6 +5,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { ICONS } from "./icons.mjs";
 
 const OUT = dirname(fileURLToPath(import.meta.url));
 mkdirSync(OUT, { recursive: true });
@@ -271,7 +272,7 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
   ];
   const gap = 24, cw = (W - gap * 2) / 3, pad = 32;
   const chipH = 36, chipGap = 8, titleBlock = 72;
-  const tw = (s) => Math.ceil(s.length * 7.4) + 44;
+  const tw = (s) => Math.ceil(s.length * 7.4) + 56;
 
   const laid = groups.map((g) => {
     let x = 0, y = 0;
@@ -296,8 +297,8 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
           (c) => `
 <g transform="translate(${pad + c.x} ${titleBlock + c.y})">
 <rect x=".5" y=".5" width="${c.w - 1}" height="${chipH - 1}" rx="10" fill="${C.inset}" stroke="${C.line}"/>
-<rect x="14" y="15" width="6" height="6" fill="${C.text}" shape-rendering="crispEdges"/>
-<text x="30" y="23" fill="${C.text}" font-size="14" font-weight="500">${esc(c.it)}</text>
+<path transform="translate(12 10) scale(.6667)" d="${ICONS[c.it]}" fill="${C.text}"/>
+<text x="36" y="23" fill="${C.text}" font-size="14" font-weight="500">${esc(c.it)}</text>
 </g>`
         )
         .join("");
