@@ -269,8 +269,8 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
     { t: "Tools & Platforms", items: ["Postman", "Figma", "Git"] },
   ];
   const gap = 24, cw = (W - gap * 2) / 3, pad = 32;
-  const chipH = 36, chipGap = 8, titleBlock = 72;
-  const tw = (s) => Math.ceil(s.length * 7.4) + 56;
+  const chipH = 48, chipGap = 8, titleBlock = 72;
+  const tw = (s) => Math.ceil(s.length * 8.2) + 72;
 
   const laid = groups.map((g) => {
     let x = 0, y = 0;
@@ -294,9 +294,9 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
         .map(
           (c) => `
 <g transform="translate(${pad + c.x} ${titleBlock + c.y})">
-<rect x=".5" y=".5" width="${c.w - 1}" height="${chipH - 1}" rx="10" fill="${C.inset}" stroke="${C.line}"/>
-<path transform="translate(12 10) scale(.6667)" d="${ICONS[c.it]}" fill="${BRAND[c.it] ?? C.text}"/>
-<text x="36" y="23" fill="${C.text}" font-size="14" font-weight="500">${esc(c.it)}</text>
+<rect x=".5" y=".5" width="${c.w - 1}" height="${chipH - 1}" rx="12" fill="${C.inset}" stroke="${C.line}"/>
+<path transform="translate(14 12) scale(1)" d="${ICONS[c.it]}" fill="${BRAND[c.it] ?? C.text}"/>
+<text x="48" y="30" fill="${C.text}" font-size="16" font-weight="500">${esc(c.it)}</text>
 </g>`
         )
         .join("");
