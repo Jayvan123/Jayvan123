@@ -195,11 +195,11 @@ const adaptive = `<style>
 
   const body = `
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.bg}" stroke="${C.line}"/>
-${pix("Hi, I'm", 64, 121, 10, C.text)}
-${pix("Jayvan", 64, 207, 10, C.text)}
+<text x="64" y="181" fill="${C.text}" font-size="72" font-weight="700" letter-spacing="-1.5">Hi, I'm</text>
+<text x="64" y="261" fill="${C.text}" font-size="72" font-weight="700" letter-spacing="-1.5">Jayvan</text>
 
-<text x="64" y="325" fill="${C.muted}" font-size="19">I build clean, responsive, and user-friendly digital</text>
-<text x="64" y="353" fill="${C.muted}" font-size="19">experiences with modern web and mobile technologies.</text>
+<text x="64" y="321" fill="${C.muted}" font-size="19">I build clean, responsive, and user-friendly digital</text>
+<text x="64" y="349" fill="${C.muted}" font-size="19">experiences with modern web and mobile technologies.</text>
 
 <!-- profile card -->
 <rect x="${cx + .5}" y="${cy + .5}" width="${cw - 1}" height="${ch - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
