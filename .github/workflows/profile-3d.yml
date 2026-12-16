@@ -32,6 +32,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           YEAR: ${{ env.CURRENT_YEAR }}
 
+      - name: Make graph monochrome
+        run: node assets/mono.mjs
+
       - name: Commit generated graph
         run: |
           git config user.name github-actions

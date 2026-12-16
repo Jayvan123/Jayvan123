@@ -15,7 +15,7 @@
 <br><br>
 
 <img src="./assets/h-activity.svg" width="100%" alt="GitHub activity" />
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Jayvan's 3D GitHub contribution graph" />
+<img src="./profile-3d-contrib/profile-mono.svg" width="100%" alt="Jayvan's 3D GitHub contribution graph" />
 
 <br><br>
 

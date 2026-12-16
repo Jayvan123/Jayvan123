@@ -1,28 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-<defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" fill="none" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
 
-</defs>
-
-<g transform="translate(0 0)">
-<rect x=".5" y=".5" width="383" height="199" rx="12" fill="#131a24" stroke="#2a3441"/>
-<rect x="24" y="24" width="48" height="48" rx="12" fill="#171f2b" stroke="#2a3441"/>
-<g transform="translate(36 36)"><rect x="0" y="2" width="24" height="20" rx="3" stroke="url(#g)" stroke-width="2"/><path d="M0 8H24" stroke="url(#g)" stroke-width="2"/><circle cx="5" cy="5" r="1" fill="url(#g)"/></g>
-<text x="24" y="108" fill="#e6edf3" font-size="20" font-weight="700">Interfaces</text>
-<text x="24" y="136" fill="#8b98a9" font-size="15">Modern, responsive UIs and</text><text x="24" y="158" fill="#8b98a9" font-size="15">reusable components with</text><text x="24" y="180" fill="#8b98a9" font-size="15">thoughtful, polished UX.</text>
-</g>
-<g transform="translate(408 0)">
-<rect x=".5" y=".5" width="383" height="199" rx="12" fill="#131a24" stroke="#2a3441"/>
-<rect x="24" y="24" width="48" height="48" rx="12" fill="#171f2b" stroke="#2a3441"/>
-<g transform="translate(36 36)"><path d="M8 6 2 12l6 6M16 6l6 6-6 6" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="24" y="108" fill="#e6edf3" font-size="20" font-weight="700">Systems</text>
-<text x="24" y="136" fill="#8b98a9" font-size="15">Frontend and backend working</text><text x="24" y="158" fill="#8b98a9" font-size="15">together to turn ideas into</text><text x="24" y="180" fill="#8b98a9" font-size="15">functional products.</text>
-</g>
-<g transform="translate(816 0)">
-<rect x=".5" y=".5" width="383" height="199" rx="12" fill="#131a24" stroke="#2a3441"/>
-<rect x="24" y="24" width="48" height="48" rx="12" fill="#171f2b" stroke="#2a3441"/>
-<g transform="translate(36 36)"><rect x="5" y="0" width="14" height="24" rx="3" stroke="url(#g)" stroke-width="2"/><path d="M10 19h4" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/></g>
-<text x="24" y="108" fill="#e6edf3" font-size="20" font-weight="700">Mobile</text>
-<text x="24" y="136" fill="#8b98a9" font-size="15">Cross-platform apps built</text><text x="24" y="158" fill="#8b98a9" font-size="15">with React Native, Expo</text><text x="24" y="180" fill="#8b98a9" font-size="15">and Flutter.</text>
-</g>
+<rect x=".5" y=".5" width="1199" height="231" rx="24" fill="#0e0e0e" stroke="#2c2c2c"/><path d="M400 32V200M800 32V200" stroke="#2c2c2c"/>
+<rect x="40.5" y="40.5" width="55" height="55" rx="14" fill="#111111" stroke="#2c2c2c"/>
+<path d="M54.5 56h27v3h-27zM54.5 59h3v3h-3zM78.5 59h3v3h-3zM54.5 62h3v3h-3zM78.5 62h3v3h-3zM54.5 65h3v3h-3zM78.5 65h3v3h-3zM54.5 68h3v3h-3zM78.5 68h3v3h-3zM54.5 71h27v3h-27zM66.5 74h3v3h-3zM60.5 77h15v3h-15z" fill="#f0f0ea" shape-rendering="crispEdges"/>
+<text x="40" y="136" fill="#f0f0ea" font-size="20" font-weight="700">Interfaces</text>
+<text x="40" y="164" fill="#8d8d88" font-size="15">Modern, responsive UIs and</text><text x="40" y="186" fill="#8d8d88" font-size="15">reusable components with</text><text x="40" y="208" fill="#8d8d88" font-size="15">thoughtful, polished UX.</text>
+<rect x="440.5" y="40.5" width="55" height="55" rx="14" fill="#111111" stroke="#2c2c2c"/>
+<path d="M457.5 60.5h3v3h-3zM469.5 60.5h3v3h-3zM475.5 60.5h3v3h-3zM454.5 63.5h3v3h-3zM469.5 63.5h3v3h-3zM478.5 63.5h3v3h-3zM451.5 66.5h3v3h-3zM466.5 66.5h3v3h-3zM481.5 66.5h3v3h-3zM454.5 69.5h3v3h-3zM463.5 69.5h3v3h-3zM478.5 69.5h3v3h-3zM457.5 72.5h3v3h-3zM463.5 72.5h3v3h-3zM475.5 72.5h3v3h-3z" fill="#f0f0ea" shape-rendering="crispEdges"/>
+<text x="440" y="136" fill="#f0f0ea" font-size="20" font-weight="700">Systems</text>
+<text x="440" y="164" fill="#8d8d88" font-size="15">Frontend and backend working</text><text x="440" y="186" fill="#8d8d88" font-size="15">together to turn ideas into</text><text x="440" y="208" fill="#8d8d88" font-size="15">functional products.</text>
+<rect x="840.5" y="40.5" width="55" height="55" rx="14" fill="#111111" stroke="#2c2c2c"/>
+<path d="M857.5 54.5h21v3h-21zM857.5 57.5h3v3h-3zM875.5 57.5h3v3h-3zM857.5 60.5h3v3h-3zM875.5 60.5h3v3h-3zM857.5 63.5h3v3h-3zM875.5 63.5h3v3h-3zM857.5 66.5h3v3h-3zM875.5 66.5h3v3h-3zM857.5 69.5h3v3h-3zM875.5 69.5h3v3h-3zM857.5 72.5h3v3h-3zM875.5 72.5h3v3h-3zM857.5 75.5h3v3h-3zM863.5 75.5h9v3h-9zM875.5 75.5h3v3h-3zM857.5 78.5h21v3h-21z" fill="#f0f0ea" shape-rendering="crispEdges"/>
+<text x="840" y="136" fill="#f0f0ea" font-size="20" font-weight="700">Mobile</text>
+<text x="840" y="164" fill="#8d8d88" font-size="15">Cross-platform apps built</text><text x="840" y="186" fill="#8d8d88" font-size="15">with React Native, Expo</text><text x="840" y="208" fill="#8d8d88" font-size="15">and Flutter.</text>
 </svg>

@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-<defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" fill="none" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<style>
+.t{fill:#1f2328}.m{fill:#59636e}.r{stroke:#d0d7de}
+@media (prefers-color-scheme:dark){.t{fill:#f0f0ea}.m{fill:#8d8d88}.r{stroke:#2c2c2c}}
+</style>
 
-</defs>
-
-<style>.t{fill:#1f2328}.m{fill:#59636e}@media (prefers-color-scheme:dark){.t{fill:#e6edf3}.m{fill:#8b98a9}}</style>
-<text x="0" y="28" fill="url(#g)" font-size="13" font-weight="700" letter-spacing="2">01 — FOCUS</text>
-<text class="t" x="0" y="60" font-size="28" font-weight="700" letter-spacing="-.5">What I do</text>
-<text class="m" x="1200" y="60" text-anchor="end" font-size="15">Interfaces, systems, and apps</text>
+<path d="M0 8h4v4h-4zM16 8h4v4h-4zM0 12h4v4h-4zM16 12h4v4h-4zM0 16h4v4h-4zM16 16h4v4h-4zM0 20h4v4h-4zM8 20h4v4h-4zM16 20h4v4h-4zM0 24h4v4h-4zM8 24h4v4h-4zM16 24h4v4h-4zM0 28h8v4h-8zM12 28h8v4h-8zM0 32h4v4h-4zM16 32h4v4h-4zM24 8h4v4h-4zM40 8h4v4h-4zM24 12h4v4h-4zM40 12h4v4h-4zM24 16h4v4h-4zM40 16h4v4h-4zM24 20h20v4h-20zM24 24h4v4h-4zM40 24h4v4h-4zM24 28h4v4h-4zM40 28h4v4h-4zM24 32h4v4h-4zM40 32h4v4h-4zM52 8h12v4h-12zM48 12h4v4h-4zM64 12h4v4h-4zM48 16h4v4h-4zM64 16h4v4h-4zM48 20h20v4h-20zM48 24h4v4h-4zM64 24h4v4h-4zM48 28h4v4h-4zM64 28h4v4h-4zM48 32h4v4h-4zM64 32h4v4h-4zM72 8h20v4h-20zM80 12h4v4h-4zM80 16h4v4h-4zM80 20h4v4h-4zM80 24h4v4h-4zM80 28h4v4h-4zM80 32h4v4h-4zM124 8h12v4h-12zM128 12h4v4h-4zM128 16h4v4h-4zM128 20h4v4h-4zM128 24h4v4h-4zM128 28h4v4h-4zM124 32h12v4h-12zM168 8h16v4h-16zM168 12h4v4h-4zM184 12h4v4h-4zM168 16h4v4h-4zM184 16h4v4h-4zM168 20h4v4h-4zM184 20h4v4h-4zM168 24h4v4h-4zM184 24h4v4h-4zM168 28h4v4h-4zM184 28h4v4h-4zM168 32h16v4h-16zM196 8h12v4h-12zM192 12h4v4h-4zM208 12h4v4h-4zM192 16h4v4h-4zM208 16h4v4h-4zM192 20h4v4h-4zM208 20h4v4h-4zM192 24h4v4h-4zM208 24h4v4h-4zM192 28h4v4h-4zM208 28h4v4h-4zM196 32h12v4h-12z" class="t" shape-rendering="crispEdges"/>
+<text class="m" x="1200" y="35" text-anchor="end" font-size="15">Interfaces, systems, and apps</text>
+<path class="r" d="M0 56.5H1200" stroke-width="1"/>
 </svg>
