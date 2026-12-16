@@ -6,6 +6,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ICONS } from "./icons.mjs";
+import { readFileSync } from "node:fs";
+
+// Brand colors per logo (dark brands are lightened or off-white to stay legible on dark chips).
+const BRAND = JSON.parse(readFileSync(new URL("./brand-colors.json", import.meta.url), "utf8"));
 
 const OUT = dirname(fileURLToPath(import.meta.url));
 mkdirSync(OUT, { recursive: true });
@@ -297,7 +301,7 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
           (c) => `
 <g transform="translate(${pad + c.x} ${titleBlock + c.y})">
 <rect x=".5" y=".5" width="${c.w - 1}" height="${chipH - 1}" rx="10" fill="${C.inset}" stroke="${C.line}"/>
-<path transform="translate(12 10) scale(.6667)" d="${ICONS[c.it]}" fill="${C.text}"/>
+<path transform="translate(12 10) scale(.6667)" d="${ICONS[c.it]}" fill="${BRAND[c.it] ?? C.text}"/>
 <text x="36" y="23" fill="${C.text}" font-size="14" font-weight="500">${esc(c.it)}</text>
 </g>`
         )
