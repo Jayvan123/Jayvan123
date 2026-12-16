@@ -216,8 +216,7 @@ const heading = (file, title, sub) => {
   const H = 64;
   const body = `
 ${pix(title, 0, 8, 4, "", { cls: "t" })}
-<text class="m" x="${W}" y="35" text-anchor="end" font-size="15">${sub}</text>
-<path class="r" d="M0 56.5H${W}" stroke-width="1"/>`;
+<text class="m" x="${W}" y="35" text-anchor="end" font-size="15">${sub}</text>`;
   save(file, svg(W, H, body, adaptive));
 };
 heading("h-focus.svg", "What I do", "Interfaces, systems, and apps");
