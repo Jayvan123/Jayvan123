@@ -312,14 +312,14 @@ ${chips}
   save("stack.svg", svg(W, H, body));
 }
 
-/* ═════════════ 5. Footer: inverted, like the reference's primary button ═════════════ */
+/* ═════════════ 5. Footer: dark panel ═════════════ */
 {
   const H = 104;
   const body = `
-<rect width="${W}" height="${H}" rx="24" fill="${C.text}"/>
-${pix("Always building. Always learning.", 40, 28, 3, C.ink)}
-<text x="40" y="82" fill="#4a4a46" font-size="15">Thanks for stopping by. Feel free to explore my repositories.</text>
-${equalizer(W - 40 - 14 * 10 + 2, 24, 14, 6, 8, 10, PAL_LIGHT)}`;
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
+${pix("Always building. Always learning.", 40, 28, 3, C.text)}
+<text x="40" y="82" fill="${C.muted}" font-size="16">Thanks for stopping by. Feel free to explore my repositories.</text>
+${equalizer(W - 40 - 14 * 10 + 2, 24, 14, 6, 8, 10, PAL_DARK)}`;
   save("footer.svg", svg(W, H, body));
 }
 
