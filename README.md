@@ -21,6 +21,6 @@
 <img src="./profile-3d-contrib/profile-mono.svg" width="100%" alt="Jayvan's 3D GitHub contribution graph" />
 -->
 
-<img src="./assets/footer.svg" width="100%" alt="Always building, always learning." />
+<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/footer.svg" width="100%" alt="Always building, always learning. See my work at jayvan-portfolio.vercel.app" /></a>
 
 </div>

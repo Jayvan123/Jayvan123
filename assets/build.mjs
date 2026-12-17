@@ -328,7 +328,7 @@ ${chips}
   const body = `
 <rect x=".5" y="${TOP + .5}" width="${W - 1}" height="${H - TOP - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
 <text x="40" y="${TOP + 52}" fill="${C.text}" font-size="28" font-weight="800" letter-spacing=".5">ALWAYS BUILDING. ALWAYS LEARNING.</text>
-<text x="40" y="${TOP + 82}" fill="${C.muted}" font-size="16">Thanks for stopping by. Feel free to explore my repositories.</text>
+<text x="40" y="${TOP + 82}" fill="${C.muted}" font-size="16">Thanks for stopping by. See my work at jayvan-portfolio.vercel.app</text>
 ${equalizer(W - 40 - 14 * 10 + 2, TOP + 24, 14, 6, 8, 10, PAL_DARK)}`;
   save("footer.svg", svg(W, H, body));
 }
