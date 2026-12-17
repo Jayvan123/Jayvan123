@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" fill="none" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="38" viewBox="0 0 1200 38" fill="none" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
 <style>
 .t{fill:#1f2328}.m{fill:#59636e}.r{stroke:#d0d7de}
 @media (prefers-color-scheme:dark){.t{fill:#f0f0ea}.m{fill:#8d8d88}.r{stroke:#2c2c2c}}
 </style>
 
-<text class="t" x="0" y="40" font-size="32" font-weight="800" letter-spacing=".5">TECH STACK</text>
-<text class="m" x="1200" y="40" text-anchor="end" font-size="15">Tools I reach for</text>
+<text class="t" x="0" y="27" font-size="32" font-weight="800" letter-spacing=".5">TECH STACK</text>
+<text class="m" x="1200" y="27" text-anchor="end" font-size="15">Tools I reach for</text>
 </svg>
