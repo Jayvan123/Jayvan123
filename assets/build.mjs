@@ -198,8 +198,8 @@ const adaptive = `<style>
 <text x="64" y="183" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">HI, I'M</text>
 <text x="64" y="283" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">JAYVAN</text>
 
-<text x="64" y="335" fill="${C.muted}" font-size="19">I build clean, responsive, and user-friendly digital</text>
-<text x="64" y="363" fill="${C.muted}" font-size="19">experiences with modern web and mobile technologies.</text>
+<text x="64" y="335" fill="${C.muted}" font-size="19">I build full-stack web and mobile products, from</text>
+<text x="64" y="363" fill="${C.muted}" font-size="19">clean interfaces to the APIs and databases behind them.</text>
 
 <!-- profile card -->
 <rect x="${cx + .5}" y="${cy + .5}" width="${cw - 1}" height="${ch - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>

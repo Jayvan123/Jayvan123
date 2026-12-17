@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building clean, responsive, user-friendly web and mobile experiences" />
+<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products" />
 
 <br><br>
 

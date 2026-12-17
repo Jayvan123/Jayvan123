@@ -5,8 +5,8 @@
 <text x="64" y="183" fill="#f0f0ea" font-size="96" font-weight="800" letter-spacing="-2">HI, I'M</text>
 <text x="64" y="283" fill="#f0f0ea" font-size="96" font-weight="800" letter-spacing="-2">JAYVAN</text>
 
-<text x="64" y="335" fill="#8d8d88" font-size="19">I build clean, responsive, and user-friendly digital</text>
-<text x="64" y="363" fill="#8d8d88" font-size="19">experiences with modern web and mobile technologies.</text>
+<text x="64" y="335" fill="#8d8d88" font-size="19">I build full-stack web and mobile products, from</text>
+<text x="64" y="363" fill="#8d8d88" font-size="19">clean interfaces to the APIs and databases behind them.</text>
 
 <!-- profile card -->
 <rect x="688.5" y="64.5" width="447" height="351" rx="24" fill="#0e0e0e" stroke="#2c2c2c"/>
