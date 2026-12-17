@@ -202,9 +202,9 @@ const adaptive = `<style>
 <text x="64" y="345" fill="${C.muted}" font-size="19">clean interfaces to the APIs and databases behind them.</text>
 
 <!-- text link: the whole hero image is wrapped in a link to the portfolio in README.md -->
-<text x="64" y="381" fill="${C.text}" font-size="16" font-weight="600" textLength="112" lengthAdjust="spacingAndGlyphs">View portfolio</text>
-<path d="M64 388.5h112" stroke="${C.text}" stroke-opacity=".35"/>
-<path d="M188 376h14m-5 -5l5 5l-5 5" stroke="${C.text}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="405" fill="${C.text}" font-size="16" font-weight="600" textLength="112" lengthAdjust="spacingAndGlyphs">View portfolio</text>
+<path d="M64 412.5h112" stroke="${C.text}" stroke-opacity=".35"/>
+<path d="M188 400h14m-5 -5l5 5l-5 5" stroke="${C.text}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
 <!-- profile card -->
 <rect x="${cx + .5}" y="${cy + .5}" width="${cw - 1}" height="${ch - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
@@ -218,10 +218,10 @@ ${code}`;
 
 /* ═════════════ 2. Section headings (sit on the page; follow its theme) ═════════════ */
 const heading = (file, title, sub) => {
-  const H = 64;
+  const H = 38;
   const body = `
-<text class="t" x="0" y="40" font-size="32" font-weight="800" letter-spacing=".5">${title.toUpperCase()}</text>
-<text class="m" x="${W}" y="40" text-anchor="end" font-size="15">${sub}</text>`;
+<text class="t" x="0" y="27" font-size="32" font-weight="800" letter-spacing=".5">${title.toUpperCase()}</text>
+<text class="m" x="${W}" y="27" text-anchor="end" font-size="15">${sub}</text>`;
   save(file, svg(W, H, body, adaptive));
 };
 heading("h-focus.svg", "What I do", "Interfaces, systems, and apps");
