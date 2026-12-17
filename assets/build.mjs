@@ -215,7 +215,7 @@ ${code}`;
 const heading = (file, title, sub) => {
   const H = 64;
   const body = `
-<text class="t" x="0" y="40" font-size="32" font-weight="700" letter-spacing="-.8">${title}</text>
+<text class="t" x="0" y="40" font-size="32" font-weight="800" letter-spacing=".5">${title.toUpperCase()}</text>
 <text class="m" x="${W}" y="40" text-anchor="end" font-size="15">${sub}</text>`;
   save(file, svg(W, H, body, adaptive));
 };
@@ -316,7 +316,7 @@ ${chips}
   const TOP = 16, H = 104 + TOP; // TOP = transparent margin above the panel
   const body = `
 <rect x=".5" y="${TOP + .5}" width="${W - 1}" height="${H - TOP - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
-<text x="40" y="${TOP + 52}" fill="${C.text}" font-size="28" font-weight="700" letter-spacing="-.5">Always building. Always learning.</text>
+<text x="40" y="${TOP + 52}" fill="${C.text}" font-size="28" font-weight="800" letter-spacing=".5">ALWAYS BUILDING. ALWAYS LEARNING.</text>
 <text x="40" y="${TOP + 82}" fill="${C.muted}" font-size="16">Thanks for stopping by. Feel free to explore my repositories.</text>
 ${equalizer(W - 40 - 14 * 10 + 2, TOP + 24, 14, 6, 8, 10, PAL_DARK)}`;
   save("footer.svg", svg(W, H, body));

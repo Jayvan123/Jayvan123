@@ -4,6 +4,6 @@
 @media (prefers-color-scheme:dark){.t{fill:#f0f0ea}.m{fill:#8d8d88}.r{stroke:#2c2c2c}}
 </style>
 
-<text class="t" x="0" y="40" font-size="32" font-weight="700" letter-spacing="-.8">GitHub activity</text>
+<text class="t" x="0" y="40" font-size="32" font-weight="800" letter-spacing=".5">GITHUB ACTIVITY</text>
 <text class="m" x="1200" y="40" text-anchor="end" font-size="15">Updated daily</text>
 </svg>
