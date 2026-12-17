@@ -333,14 +333,14 @@ ${equalizer(W - 40 - 14 * 10 + 2, TOP + 24, 14, 6, 8, 10, PAL_DARK)}`;
   save("footer.svg", svg(W, H, body));
 }
 
-/* ═════════════ 6. Primary button: portfolio link (the README wraps this image in a link) ═════════════ */
+/* ═════════════ 6. Header action: small portfolio button (README wraps it in a link, right-aligned above the hero) ═════════════ */
 {
-  const BW = 304, BH = 56, M = 16; // M = transparent margin above and below, so spacing is exact
+  const BW = 176, BH = 40, GAP = 16; // GAP = transparent space below, before the hero
   const body = `
-<rect x="0" y="${M}" width="${BW}" height="${BH}" rx="16" fill="${C.text}"/>
-<text x="32" y="${M + 34}" fill="${C.ink}" font-size="17" font-weight="700">View my portfolio</text>
-<path d="M${BW - 52} ${M + 28}h20m-7 -7l7 7l-7 7" stroke="${C.ink}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`;
-  save("btn-portfolio.svg", svg(BW, BH + M * 2, body));
+<rect x="0" y="0" width="${BW}" height="${BH}" rx="12" fill="${C.text}"/>
+<text x="20" y="25" fill="${C.ink}" font-size="14" font-weight="700">View portfolio</text>
+<path d="M${BW - 34} 20h12m-4.5 -4.5l4.5 4.5l-4.5 4.5" stroke="${C.ink}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  save("btn-portfolio.svg", svg(BW, BH + GAP, body));
 }
 
 console.log("assets written to", OUT);

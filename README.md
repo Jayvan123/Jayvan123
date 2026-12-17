@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products" />
+<div align="right">
+<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/btn-portfolio.svg" width="176" alt="View portfolio: jayvan-portfolio.vercel.app" /></a>
+</div>
 
-<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/btn-portfolio.svg" width="304" alt="View my portfolio: jayvan-portfolio.vercel.app" /></a>
+<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products" />
 
 <br><br>
 
