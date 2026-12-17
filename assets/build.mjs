@@ -212,8 +212,8 @@ const adaptive = `<style>
 
   const body = `
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.bg}" stroke="${C.line}"/>
-<text x="64" y="165" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">HI, I'M</text>
-<text x="64" y="265" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">JAYVAN</text>
+<text x="64" y="165" fill="${C.text}" font-size="92" font-weight="700" letter-spacing="1" font-family="'Trajan Pro', Cinzel, Georgia, 'Times New Roman', serif">HI, I'M</text>
+<text x="64" y="265" fill="${C.text}" font-size="92" font-weight="700" letter-spacing="1" font-family="'Trajan Pro', Cinzel, Georgia, 'Times New Roman', serif">JAYVAN</text>
 
 <text x="64" y="317" fill="${C.muted}" font-size="19">I build full-stack web and mobile products, from</text>
 <text x="64" y="345" fill="${C.muted}" font-size="19">clean interfaces to the APIs and databases behind them.</text>
