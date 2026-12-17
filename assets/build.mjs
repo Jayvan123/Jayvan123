@@ -265,9 +265,16 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
     { t: "Backend", items: ["Node.js", "Express.js", "Laravel", "Inertia.js"] },
     { t: "Mobile", items: ["React Native", "Expo", "Flutter"] },
     { t: "Databases", items: ["MySQL", "PostgreSQL"] },
-    { t: "Tools & Platforms", items: ["Postman", "Figma", "Git"] },
+    { t: "Tools & Platforms", items: ["Postman", "Git"] },
+    { t: "Multimedia Skills", wide: true, items: ["Adobe Photoshop", "Canva", "Figma", "OBS Studio", "Meta Business Suite"] },
   ];
-  const gap = 24, cw = (W - gap * 2) / 3, pad = 32;
+  // Authored monogram badges for brands Simple Icons does not carry.
+  const BADGES = {
+    "Adobe Photoshop": `<rect x="1" y="1" width="22" height="22" rx="5" fill="#001E36" stroke="#31A8FF" stroke-width="1.5"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="800" fill="#31A8FF" font-family="${SANS}">Ps</text>`,
+    "Canva": `<circle cx="12" cy="12" r="11" fill="#00C4CC"/><text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="700" font-style="italic" fill="#ffffff" font-family="${SANS}">C</text>`,
+  };
+  const gap = 24, cw3 = (W - gap * 2) / 3, pad = 32;
+  const cwOf = (g) => (g.wide ? W : cw3);
   const chipH = 48, chipGap = 8, titleBlock = 72;
   const tw = (s) => Math.ceil(s.length * 8.2) + 72;
 
@@ -275,26 +282,27 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
     let x = 0, y = 0;
     const chips = g.items.map((it) => {
       const w = tw(it);
-      if (x + w > cw - pad * 2) { x = 0; y += chipH + chipGap; }
+      if (x + w > cwOf(g) - pad * 2) { x = 0; y += chipH + chipGap; }
       const r = { it, x, y, w };
       x += w + chipGap;
       return r;
     });
     return { ...g, chips, h: titleBlock + y + chipH + pad };
   });
-  const rowH = [Math.max(...laid.slice(0, 3).map((g) => g.h)), Math.max(...laid.slice(3).map((g) => g.h))];
-  const H = rowH[0] + gap + rowH[1];
+  const rowH = [Math.max(...laid.slice(0, 3).map((g) => g.h)), Math.max(...laid.slice(3, 6).map((g) => g.h)), laid[6].h];
+  const rowY = [0, rowH[0] + gap, rowH[0] + rowH[1] + gap * 2];
+  const H = rowY[2] + rowH[2];
 
   const body = laid
     .map((g, i) => {
-      const x = (i % 3) * (cw + gap), row = Math.floor(i / 3);
-      const y = row ? rowH[0] + gap : 0, h = rowH[row];
+      const cw = cwOf(g), row = Math.floor(i / 3);
+      const x = (i % 3) * (cw3 + gap), y = rowY[row], h = rowH[row];
       const chips = g.chips
         .map(
           (c) => `
 <g transform="translate(${pad + c.x} ${titleBlock + c.y})">
 <rect x=".5" y=".5" width="${c.w - 1}" height="${chipH - 1}" rx="12" fill="${C.inset}" stroke="${C.line}"/>
-<path transform="translate(14 12) scale(1)" d="${ICONS[c.it]}" fill="${BRAND[c.it] ?? C.text}"/>
+<g transform="translate(14 12)">${BADGES[c.it] ?? `<path d="${ICONS[c.it]}" fill="${BRAND[c.it] ?? C.text}"/>`}</g>
 <text x="48" y="30" fill="${C.text}" font-size="16" font-weight="500">${esc(c.it)}</text>
 </g>`
         )
