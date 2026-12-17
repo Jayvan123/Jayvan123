@@ -195,11 +195,16 @@ const adaptive = `<style>
 
   const body = `
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.bg}" stroke="${C.line}"/>
-<text x="64" y="183" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">HI, I'M</text>
-<text x="64" y="283" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">JAYVAN</text>
+<text x="64" y="165" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">HI, I'M</text>
+<text x="64" y="265" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">JAYVAN</text>
 
-<text x="64" y="335" fill="${C.muted}" font-size="19">I build full-stack web and mobile products, from</text>
-<text x="64" y="363" fill="${C.muted}" font-size="19">clean interfaces to the APIs and databases behind them.</text>
+<text x="64" y="317" fill="${C.muted}" font-size="19">I build full-stack web and mobile products, from</text>
+<text x="64" y="345" fill="${C.muted}" font-size="19">clean interfaces to the APIs and databases behind them.</text>
+
+<!-- text link: the whole hero image is wrapped in a link to the portfolio in README.md -->
+<text x="64" y="381" fill="${C.text}" font-size="16" font-weight="600" textLength="112" lengthAdjust="spacingAndGlyphs">View portfolio</text>
+<path d="M64 388.5h112" stroke="${C.text}" stroke-opacity=".35"/>
+<path d="M188 376h14m-5 -5l5 5l-5 5" stroke="${C.text}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
 <!-- profile card -->
 <rect x="${cx + .5}" y="${cy + .5}" width="${cw - 1}" height="${ch - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
@@ -331,16 +336,6 @@ ${chips}
 <text x="40" y="${TOP + 82}" fill="${C.muted}" font-size="16">Thanks for stopping by. See my work at jayvan-portfolio.vercel.app</text>
 ${equalizer(W - 40 - 14 * 10 + 2, TOP + 24, 14, 6, 8, 10, PAL_DARK)}`;
   save("footer.svg", svg(W, H, body));
-}
-
-/* ═════════════ 6. Header action: small portfolio button (README wraps it in a link, right-aligned above the hero) ═════════════ */
-{
-  const BW = 176, BH = 40, GAP = 16; // GAP = transparent space below, before the hero
-  const body = `
-<rect x="0" y="0" width="${BW}" height="${BH}" rx="12" fill="${C.text}"/>
-<text x="20" y="25" fill="${C.ink}" font-size="14" font-weight="700">View portfolio</text>
-<path d="M${BW - 34} 20h12m-4.5 -4.5l4.5 4.5l-4.5 4.5" stroke="${C.ink}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
-  save("btn-portfolio.svg", svg(BW, BH + GAP, body));
 }
 
 console.log("assets written to", OUT);

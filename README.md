@@ -1,10 +1,6 @@
 <div align="center">
 
-<div align="right">
-<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/btn-portfolio.svg" width="176" alt="View portfolio: jayvan-portfolio.vercel.app" /></a>
-</div>
-
-<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products" />
+<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products. View portfolio: jayvan-portfolio.vercel.app" /></a>
 
 <br><br>
 
