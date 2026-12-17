@@ -262,7 +262,7 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
   const groups = [
     { t: "Languages", items: ["TypeScript", "JavaScript", "C++", "Java", "PHP", "Python"] },
     { t: "Frontend", items: ["React", "Next.js", "Vite", "Tailwind CSS", "Electron", "Bootstrap", "HTML5", "CSS3"] },
-    { t: "Backend", items: ["Node.js", "Express.js", "Laravel"] },
+    { t: "Backend", items: ["Node.js", "Express.js", "Laravel", "Inertia.js"] },
     { t: "Mobile", items: ["React Native", "Expo", "Flutter"] },
     { t: "Databases", items: ["MySQL", "PostgreSQL"] },
     { t: "Tools & Platforms", items: ["Postman", "Figma", "Git"] },
