@@ -265,11 +265,14 @@ ${c.d.map((l, j) => `<text x="${x}" y="${164 + j * 22}" fill="${C.muted}" font-s
     { t: "Backend", items: ["Node.js", "Express.js", "Laravel", "Inertia.js"] },
     { t: "Mobile", items: ["React Native", "Expo", "Flutter"] },
     { t: "Databases", items: ["MySQL", "PostgreSQL"] },
-    { t: "Tools & Platforms", items: ["Postman", "Git"] },
+    { t: "Tools & Platforms", items: ["Postman", "Git", "VS Code", "Antigravity", "Orca", "Laragon"] },
     { t: "Multimedia Skills", wide: true, items: ["Adobe Photoshop", "Canva", "Figma", "OBS Studio", "Meta Business Suite"] },
   ];
   // Authored monogram badges for brands Simple Icons does not carry.
   const BADGES = {
+    "VS Code": `<rect x="1" y="1" width="22" height="22" rx="5" fill="#0B1E33" stroke="#3BA0F0" stroke-width="1.5"/><path d="M9 8l-4 4 4 4M15 8l4 4-4 4" stroke="#3BA0F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`,
+    "Antigravity": `<circle cx="12" cy="12" r="11" fill="#14181f" stroke="#8AB4F8" stroke-width="1.5"/><path d="M12 5.5l6 12h-3.2L12 11.8 9.2 17.5H6z" fill="#8AB4F8"/>`,
+    "Orca": `<circle cx="12" cy="12" r="11" fill="#f0f0ea"/><path d="M4.5 13.5c2.5-4 6.5-6.5 11-5.5l2-2.5.5 3.2c1 .8 1.8 1.9 2.3 3.1-3.2.2-4.6 2.2-7.6 2.7-3.2.5-6.4-.2-8.2-1z" fill="#0a0a0a"/>`,
     "Adobe Photoshop": `<rect x="1" y="1" width="22" height="22" rx="5" fill="#001E36" stroke="#31A8FF" stroke-width="1.5"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="800" fill="#31A8FF" font-family="${SANS}">Ps</text>`,
     "Canva": `<circle cx="12" cy="12" r="11" fill="#00C4CC"/><text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="700" font-style="italic" fill="#ffffff" font-family="${SANS}">C</text>`,
   };
