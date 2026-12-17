@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products. View portfolio: jayvan-portfolio.vercel.app" /></a>
+<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/hero.svg" width="1200" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products. View portfolio: jayvan-portfolio.vercel.app" /></a>
 
 <br><br>
 
@@ -19,6 +19,6 @@
 <img src="./profile-3d-contrib/profile-mono.svg" width="100%" alt="Jayvan's 3D GitHub contribution graph" />
 -->
 
-<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/footer.svg" width="100%" alt="Always building, always learning. See my work at jayvan-portfolio.vercel.app" /></a>
+<a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/footer.svg" width="1200" alt="Always building, always learning. See my work at jayvan-portfolio.vercel.app" /></a>
 
 </div>
