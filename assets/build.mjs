@@ -193,6 +193,23 @@ const adaptive = `<style>
     .map((c, i) => `<rect x="${cx + 32 + i * 6}" y="${cy + 32}" width="4" height="4" fill="${c}"/>`)
     .join("");
 
+  // anime image (right) — GIF embedded as a data URI so it travels inside the SVG
+  // anime image (right): full-height, bleeds off the card edge and fades into the dark background on the left
+  const ax = 300, aw = W - ax, ah = H, ay = 0;
+  const gif = readFileSync(join(dirname(fileURLToPath(import.meta.url)), "hero-anime.gif")).toString("base64");
+  const anime = `
+<defs>
+<clipPath id="animeClip"><path d="M${ax} 0H${W - 24}a24 24 0 0 1 24 24V${H - 24}a24 24 0 0 1 -24 24H${ax}Z"/></clipPath>
+<linearGradient id="animeFadeX" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".15" stop-color="#fff" stop-opacity=".05"/><stop offset=".3" stop-color="#fff" stop-opacity=".2"/><stop offset=".45" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity=".9"/><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="animeMask" maskUnits="userSpaceOnUse" x="${ax}" y="0" width="${aw}" height="${ah}"><rect x="${ax}" y="0" width="${aw}" height="${ah}" fill="url(#animeFadeX)"/></mask>
+<linearGradient id="animeShade" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="#080808" stop-opacity="0"/><stop offset="1" stop-color="#080808" stop-opacity=".5"/></linearGradient>
+</defs>
+<g clip-path="url(#animeClip)"><g mask="url(#animeMask)">
+<image x="${ax}" y="0" width="${aw}" height="${ah}" preserveAspectRatio="xMaxYMid slice" href="data:image/gif;base64,${gif}"/>
+<rect x="${ax}" y="0" width="${aw}" height="${ah}" fill="url(#animeShade)"/>
+</g></g>
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" stroke="${C.line}"/>`;
+
   const body = `
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.bg}" stroke="${C.line}"/>
 <text x="64" y="165" fill="${C.text}" font-size="96" font-weight="800" letter-spacing="-2">HI, I'M</text>
@@ -206,6 +223,11 @@ const adaptive = `<style>
 <path d="M64 412.5h112" stroke="${C.text}" stroke-opacity=".35"/>
 <path d="M188 400h14m-5 -5l5 5l-5 5" stroke="${C.text}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
+${anime}`;
+
+  /* Profile card (code block): kept but switched off in favour of the anime image above.
+     To bring it back, put ${profileCard} in the body template in place of ${anime}. */
+  const profileCard = `
 <!-- profile card -->
 <rect x="${cx + .5}" y="${cy + .5}" width="${cw - 1}" height="${ch - 1}" rx="24" fill="${C.panel}" stroke="${C.line}"/>
 <g shape-rendering="crispEdges">${marks}</g>
