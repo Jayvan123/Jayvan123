@@ -9,9 +9,9 @@
 <text x="64" y="345" fill="#8d8d88" font-size="19">clean interfaces to the APIs and databases behind them.</text>
 
 <!-- text link: the whole hero image is wrapped in a link to the portfolio in README.md -->
-<text x="64" y="381" fill="#f0f0ea" font-size="16" font-weight="600" textLength="112" lengthAdjust="spacingAndGlyphs">View portfolio</text>
-<path d="M64 388.5h112" stroke="#f0f0ea" stroke-opacity=".35"/>
-<path d="M188 376h14m-5 -5l5 5l-5 5" stroke="#f0f0ea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="405" fill="#f0f0ea" font-size="16" font-weight="600" textLength="112" lengthAdjust="spacingAndGlyphs">View portfolio</text>
+<path d="M64 412.5h112" stroke="#f0f0ea" stroke-opacity=".35"/>
+<path d="M188 400h14m-5 -5l5 5l-5 5" stroke="#f0f0ea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
 <!-- profile card -->
 <rect x="688.5" y="64.5" width="447" height="351" rx="24" fill="#0e0e0e" stroke="#2c2c2c"/>
