@@ -2,7 +2,6 @@
 
 <a href="https://jayvan-portfolio.vercel.app/"><img src="./assets/hero.svg" width="1200" alt="Hi, I'm Jayvan — Software Developer building full-stack web and mobile products. View portfolio: jayvan-portfolio.vercel.app" /></a>
 
-<br><br>
 
 <!--
   What I do (hidden). To show it again, remove this comment wrapper.
